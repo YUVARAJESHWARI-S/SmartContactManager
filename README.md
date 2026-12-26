@@ -6,7 +6,7 @@ An Android app to save, search, edit and delete contacts. It is written in Kotli
 
 | Home | Add contact | Contact list |
 |:---:|:---:|:---:|
-| <img src="home.png" width="230"> | <img src="add.png" width="230"> | <img src="list.png" width="230"> |
+| <img src="screenshots/home.png" width="230"> | <img src="screenshots/add.png" width="230"> | <img src="screenshots/list.png" width="230"> |
 | Empty state with search and add button | Form for a new contact | Saved contact with edit and delete |
 
 ## Features
