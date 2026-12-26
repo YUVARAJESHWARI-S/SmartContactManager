@@ -205,7 +205,7 @@ Sorting is supported here through `setSort()`, but the screen has no sort contro
 ## Installation
 
 ```bash
-git clone https://github.com/pugazh-ppk/Smartcontact_Manager.git
+git clone https://github.com/YUVARAJESHWARI-S/SmartContactManager.git
 ```
 
 1. Open the folder in Android Studio.
